@@ -252,7 +252,7 @@ const App = () => {
   OneSignal.Debug.setLogLevel(LogLevel.Verbose);
 
   // OneSignal ініціалізація
-  OneSignal.initialize('e862410f-defc-42ba-b5b4-b22c308e4933');
+  OneSignal.initialize('a2e9c539-11c1-48f6-b2d9-5d81db8c660f');
   //OneSignal.Debug.setLogLevel(OneSignal.LogLevel.Verbose);
 
   // Встановлюємо цей ID як OneSignal External ID
